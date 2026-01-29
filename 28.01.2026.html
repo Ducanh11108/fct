@@ -1,0 +1,63 @@
+<!--
+Thuộc tính | Giá trị | Ví dụ | Mô tả
+
+align | Left, Center, Right | Align="center" | 
+Dùng để sắp xếp vị trí hiển thị nội dung. 
+Không khuyến khích sử dụng. 
+Dùng thuộc tính CSS để thay thế.
+
+border | Pixel (px) | Border="1" | 
+Xác định đường viền bao quanh bảng
+
+cellpadding | Pixel (px) | Cellpadding="5" | 
+Xác định khoảng cách nội dung với mép cột
+
+cellspacing | Pixel (px) | Cellspacing="5" | 
+Xác định khoảng cách giữa 2 cột, hai hàng
+
+colspan | Số | Colspan="2" | 
+Gộp 2 cột thành 1
+
+rowspan | Số | Rowspan="2" | 
+Gộp 2 hàng thành 1
+
+
+- Kết hợp các thuộc tính của bảng
+-->
+<body>
+    <table width="500" border="1">
+        <caption>Tiêu đề bảng</caption>
+        <thead>
+            <tr>
+                <th>Cột 1</th><th>Cột 2</th>
+                <th>Cột 3</th><th>Cột 4</th>
+                <th>Cột 5</th><th>Cột 6</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Cột 1</td><td>Cột 2</td>
+                <th>Cột 3</th><th>Cột 4</th>
+                <th>Cột 5</th><th>Cột 6</th>
+            </tr>
+            <tr>
+                <td>Cột 2</td><td>Cột 3</td>
+                <td>Cột 4</td><td>Cột 5</td>
+                <td>Cột 6</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">Cột 5</td>
+                <td>Cột 6</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+<!--Biểu mẫu <form>-->
+    <body>
+        <form action="" method="" enctype="multipart/form-data" id="formid">
+            
+        </form>
+    </body>
